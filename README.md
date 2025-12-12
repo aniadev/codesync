@@ -93,3 +93,39 @@ git push -u origin main
 
 Replace `git@github.com:your-username/your-repo.git` with your remote repository URL.
 
+## macOS releases
+You can produce macOS binaries for both Intel (x86_64) and Apple Silicon (aarch64), then create a universal binary.
+
+Local build steps (macOS):
+
+```bash
+# Build for Intel
+rustup target add x86_64-apple-darwin
+cargo build --release --target x86_64-apple-darwin
+
+# Build for Apple Silicon
+rustup target add aarch64-apple-darwin
+cargo build --release --target aarch64-apple-darwin
+
+# Combine with lipo
+lipo -create \
+  target/x86_64-apple-darwin/release/codesync \
+  target/aarch64-apple-darwin/release/codesync \
+  -output dist/codesync
+chmod +x dist/codesync
+zip -j dist/codesync-macos-universal.zip dist/codesync
+```
+
+Or use the convenience script:
+
+```bash
+scripts/build_macos_universal.sh
+```
+
+CI (GitHub Actions):
+- A workflow is included at `.github/workflows/release-macos.yml` which builds both architectures on macOS runners, creates a universal binary, and publishes it when a tag is pushed (for example `v1.0.0`).
+
+Signing and notarization
+- For distributing outside the App Store, consider signing and notarizing the binary. This requires a Mac developer account and the Apple notary tools; those steps are not included in this repository but can be integrated into the release workflow.
+
+
