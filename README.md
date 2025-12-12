@@ -82,3 +82,14 @@ This repository does not include a license file. Add a `LICENSE` if you wish to 
 ## Contributing
 Contributions are welcome. Open an issue or a pull request with suggested changes or fixes.
 
+## Git setup
+If you want to push this project to a remote repository (for example GitHub), run:
+
+```bash
+git remote add origin git@github.com:your-username/your-repo.git
+git branch -M main
+git push -u origin main
+```
+
+Replace `git@github.com:your-username/your-repo.git` with your remote repository URL.
+
