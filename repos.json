@@ -1,0 +1,372 @@
+[
+  {
+    "path": "Standalone/LocketUploader/LocketUploader_BE",
+    "origin": "git@github.com:aniadev/LocketUploaderBE.git",
+    "branch": "main"
+  },
+  {
+    "path": "Standalone/LocketUploader/LocketUploader_FE",
+    "origin": "git@github.com:aniadev/LocketUploaderFE.git",
+    "branch": "main"
+  },
+  {
+    "path": "GoLang/hodo-core-go",
+    "origin": "git@github.com:aniadev/hodo-core-go.git",
+    "branch": "hdev"
+  },
+  {
+    "path": "Plugins/prettier-plugin-aiken",
+    "origin": "git@github.com:aniadev/prettier-plugin-aiken.git",
+    "branch": "master"
+  },
+  {
+    "path": "Typescript/fb-server-ts",
+    "origin": "git@github.com:aniadev/fb-server-ts.git",
+    "branch": "develop"
+  },
+  {
+    "path": "Vue/antdesign-crm",
+    "origin": "git@gitlab.com:vue-templates1/antdesign-crm.git",
+    "branch": "master"
+  },
+  {
+    "path": "Vue/vue-devtools",
+    "origin": "https://github.com/vuejs/vue-devtools",
+    "branch": "main"
+  },
+  {
+    "path": "Vue/cardano-wallet-vue",
+    "origin": "git@github.com:aniadev/cardano-wallet-vue.git",
+    "branch": "main"
+  },
+  {
+    "path": "Vue/portfolio",
+    "origin": "git@github.com:aniadev/portfolio.git",
+    "branch": "master"
+  },
+  {
+    "path": "Vue/hydra-wallet-vue",
+    "origin": "git@github.com:aniadev/hydra-wallet-vue.git",
+    "branch": "feat/rps-game"
+  },
+  {
+    "path": "Vue/blockchain-cbex-web",
+    "origin": "git@gitlab.com:beedu3/blockchain-cbex-web.git",
+    "branch": "master"
+  },
+  {
+    "path": "Rust/copy-without-folder",
+    "origin": "git@github.com:aniadev/rust-copyfier-tool.git",
+    "branch": "main"
+  },
+  {
+    "path": "Rust/hydra-control-plane",
+    "origin": "https://github.com/cardano-scaling/hydra-control-plane.git",
+    "branch": "master"
+  },
+  {
+    "path": "Java/cardano-telegram-bot",
+    "origin": "git@gitlab.com:cantek-group/cardano-telegram-bot.git",
+    "branch": "develop"
+  },
+  {
+    "path": "Java/cardano-wallet",
+    "origin": "https://aniadev@gitlab.com/cantek-group/cardano-wallet.git",
+    "branch": "develop"
+  },
+  {
+    "path": "Reactjs/hydra-hub-consumer",
+    "origin": "git@github.com:aniadev/hydra-hub-consumer.git",
+    "branch": "main"
+  },
+  {
+    "path": "Reactjs/gifts-reactjs",
+    "origin": "git@github.com:aniadev/gifts-reactjs.git",
+    "branch": "master"
+  },
+  {
+    "path": "ITSA/nuxt3-benhviendakhoa",
+    "origin": "git@gitlab.com:aniadev/nuxt3-benhviendakhoa.git",
+    "branch": "fix/1.0.1"
+  },
+  {
+    "path": "ITSA/itsa-home",
+    "origin": "git@gitlab.com:itsol4/itsa-home.git",
+    "branch": "master"
+  },
+  {
+    "path": "blockchain/cardano-aiken/aiken-doom",
+    "origin": "https://github.com/cardano-scaling/aiken-doom.git",
+    "branch": "main"
+  },
+  {
+    "path": "blockchain/blockchain-2025-swapdex-project/monswap-sdk",
+    "origin": "https://aniadev9@github.com/MonchainDev/monswap-sdk.git",
+    "branch": "main"
+  },
+  {
+    "path": "blockchain/blockchain-2025-swapdex-project/frontend-configs",
+    "origin": "https://aniadev9@github.com/MonchainDev/frontend-configs.git",
+    "branch": "main"
+  },
+  {
+    "path": "blockchain/blockchain-2025-swapdex-project/wicchain-sdk",
+    "origin": "https://aniadev9@github.com/MonchainDev/monchain-sdk.git",
+    "branch": "prod/wicchain-uat"
+  },
+  {
+    "path": "blockchain/blockchain-2025-swapdex-project/swap-client-frontend",
+    "origin": "https://aniadev9@github.com/MonchainDev/swap-client-frontend.git",
+    "branch": "deploy/wicchain-uat"
+  },
+  {
+    "path": "blockchain/blockchain-2025-swapdex-project/blockscout-frontent",
+    "origin": "https://aniadev9@github.com/MonchainDev/frontend.git",
+    "branch": "dev/fix/update-ui"
+  },
+  {
+    "path": "blockchain/blockchain-2025-swapdex-project/monchain-swap-contract-v1",
+    "origin": "https://aniadev9@github.com/MonchainDev/monchain-swap-contract-v1.git",
+    "branch": "master"
+  },
+  {
+    "path": "blockchain/blockchain-2025-swapdex-project/monchain-price",
+    "origin": "https://aniadev9@github.com/MonchainDev/monchain-price.git",
+    "branch": "master"
+  },
+  {
+    "path": "blockchain/blockchain-2025-swapdex-project/blockscout",
+    "origin": "https://github.com/blockscout/blockscout.git",
+    "branch": "master"
+  },
+  {
+    "path": "blockchain/blockchain-2025-swapdex-project/monchain-explorer-frontend",
+    "origin": "https://aniadev9@github.com/MonchainDev/monchain-explorer-web.git",
+    "branch": "deploy/wicchain-uat"
+  },
+  {
+    "path": "blockchain/blockchain-2025-swapdex-project/monchain-sdk",
+    "origin": "https://aniadev9@github.com/MonchainDev/monchain-sdk.git",
+    "branch": "main"
+  },
+  {
+    "path": "blockchain/blockchain-2025-swapdex-project/exchange-v3-subgraphs",
+    "origin": "https://aniadev9@github.com/MonchainDev/exchange-v3-subgraphs.git",
+    "branch": "main"
+  },
+  {
+    "path": "blockchain/hydra-manager/rps-backend",
+    "origin": "git@github.com:Vtechcom/rock-paper-scissors-nestjs.git",
+    "branch": "master"
+  },
+  {
+    "path": "blockchain/hydra-manager/hydra-fastpay-nestjs",
+    "origin": "git@github.com:Vtechcom/hydra-fastpay-nestjs.git",
+    "branch": "master"
+  },
+  {
+    "path": "blockchain/hydra-manager/hexcore-ai-agent",
+    "origin": "git@github.com:aniadev/hexcore-ai-agent.git",
+    "branch": "master"
+  },
+  {
+    "path": "blockchain/hydra-manager/hexcore-ui",
+    "origin": "git@github.com:Vtechcom/hexcore-ui.git",
+    "branch": "master"
+  },
+  {
+    "path": "blockchain/hydra-manager/hydra-consumer-portal",
+    "origin": "git@github.com:aniadev/hydra-consumer-portal.git",
+    "branch": "master"
+  },
+  {
+    "path": "blockchain/hydra-manager/hydra-game-flappy-bird-nestjs",
+    "origin": "git@github.com:Vtechcom/hydra-game-flappy-bird-nestjs.git",
+    "branch": "master"
+  },
+  {
+    "path": "blockchain/hydra-manager/hydra-game-flappy-brid-nextjs",
+    "origin": "git@github.com:Vtechcom/hydra-game-flappy-brid-nextjs.git",
+    "branch": "main"
+  },
+  {
+    "path": "blockchain/hydra-manager/hydra-hexcore-proxy",
+    "origin": "git@github.com:Vtechcom/hydra-hexcore-proxy.git",
+    "branch": "master"
+  },
+  {
+    "path": "AI/PM-qycy",
+    "origin": "git@github.com:aniadev/demo-ba-agent-qnn.git",
+    "branch": "main"
+  },
+  {
+    "path": "Beedu/blockchain-met-web",
+    "origin": "https://gitlab.com/beedu-blockchain/blockchain-met-web.git",
+    "branch": "hai_dev"
+  },
+  {
+    "path": "Beedu/blockchain-web-app",
+    "origin": "https://gitlab.com/beedu-blockchain/blockchain-web-app",
+    "branch": "hdev_ex_io"
+  },
+  {
+    "path": "Beedu/blockchain-web-backoffice",
+    "origin": "https://gitlab.com/beedu-blockchain/blockchain-web-backoffice.git",
+    "branch": "haidev_bo"
+  },
+  {
+    "path": "Vtechcom/rps_validator_test",
+    "origin": "git@github.com:Vtechcom/rps_validator_test.git",
+    "branch": "main"
+  },
+  {
+    "path": "Vtechcom/hydra-htlc-demo",
+    "origin": "git@github.com:Vtechcom/hydra-htlc-demo.git",
+    "branch": "master"
+  },
+  {
+    "path": "Vtechcom/hydrawallet-sdk",
+    "origin": "git@github.com:aniadev/hydrawallet-sdk.git",
+    "branch": "docs/hydrasdk.com"
+  },
+  {
+    "path": "Vtechcom/rps_validator",
+    "origin": "git@github.com:Vtechcom/rps_validator.git",
+    "branch": "feat/mesh-script"
+  },
+  {
+    "path": "Vtechcom/eutxo-l2-interop",
+    "origin": "git@github.com:Vtechcom/eutxo-l2-interop.git",
+    "branch": "main"
+  },
+  {
+    "path": "Vtechcom/cardano-defi-client",
+    "origin": "git@github.com:aniadev/hydra-games-nuxt.git",
+    "branch": "master"
+  },
+  {
+    "path": "Vtechcom/htlc-lightning-proposal-fund15",
+    "origin": "git@github.com:aniadev/htlc-lightning-proposal-fund15.git",
+    "branch": "master"
+  },
+  {
+    "path": "Vtechcom/blockchain-common-services/exchange-rate",
+    "origin": "git@gitlab.com:vtechcom1/blockchain-exchange-rate-service.git",
+    "branch": "master"
+  },
+  {
+    "path": "Vtechcom/hydraone-web-client",
+    "origin": "git@github.com:Vtechcom/hydraone-web-client.git",
+    "branch": "master"
+  },
+  {
+    "path": "Vtechcom/seminar-voting-app",
+    "origin": "git@github.com:aniadev/seminar-voting-webapp.git",
+    "branch": "master"
+  },
+  {
+    "path": "Vtechcom/hydrahub-portal-frontend",
+    "origin": "git@github.com:Vtechcom/hydrahub-portal-frontend.git",
+    "branch": "develop"
+  },
+  {
+    "path": "Vtechcom/hydra-network-docs-v2",
+    "origin": "git@github.com:Vtechcom/hydra-network-docs.git",
+    "branch": "master"
+  },
+  {
+    "path": "Vtechcom/hydra-wallet-nuxt",
+    "origin": "git@gitlab.com:aniadev/hydra-wallet-nuxt.git",
+    "branch": "release-v1"
+  },
+  {
+    "path": "Vtechcom/cardano-installer",
+    "origin": "git@github.com:Vtechcom/cardano-installer.git",
+    "branch": "main"
+  },
+  {
+    "path": "Vtechcom/hydra-network-docs",
+    "origin": "git@github.com:tony-thanh/hydra-network-docs.git",
+    "branch": "main"
+  },
+  {
+    "path": "Vtechcom/developer-portal",
+    "origin": "git@github.com:Vtechcom/developer-portal.git",
+    "branch": "staging"
+  },
+  {
+    "path": "Vtechcom/bobugo-webapp",
+    "origin": "git@github.com:aniadev/nuxt-base-v2.git",
+    "branch": "master"
+  },
+  {
+    "path": "Vtechcom/opensource-hydra-sdk",
+    "origin": "git@github.com:Vtechcom/hydra-sdk.git",
+    "branch": "demo/bf-intergration"
+  },
+  {
+    "path": "Vtechcom/hydra-wallet-client",
+    "origin": "git@github.com:Vtechcom/hydra-wallet-client.git",
+    "branch": "master"
+  },
+  {
+    "path": "Vtechcom/hydra-hub/hydrahub-gateway",
+    "origin": "git@github.com:Vtechcom/hydra-hub.git",
+    "branch": "master"
+  },
+  {
+    "path": "Vtechcom/hydra",
+    "origin": "git@github.com:Vtechcom/hydra.git",
+    "branch": "vrom911/hydra-sdk-app"
+  },
+  {
+    "path": "Vtechcom/deposit-batcher-validator",
+    "origin": "git@github.com:Vtechcom/deposit-batcher-validator.git",
+    "branch": "master"
+  },
+  {
+    "path": "Nuxt/room-sense-display",
+    "origin": "git@github.com:aniadev/room-sense-display.git",
+    "branch": "master"
+  },
+  {
+    "path": "Nuxt/nuxt-base",
+    "origin": "git@github.com:aniadev/nuxt-base.git",
+    "branch": "master"
+  },
+  {
+    "path": "Aiken-lang/aiken-design-patterns",
+    "origin": "https://github.com/Anastasia-Labs/aiken-design-patterns.git",
+    "branch": "main"
+  },
+  {
+    "path": "TABTAB/message-backend",
+    "origin": "https://hdev99@github.com/any-chat-serivce/message-backend.git",
+    "branch": "master"
+  },
+  {
+    "path": "TABTAB/tabtab",
+    "origin": "https://hdev99@github.com/hunglt2604/tabtab.git",
+    "branch": "feat/TAB-1230/grid-field-project-page"
+  },
+  {
+    "path": "TABTAB/back-office",
+    "origin": "https://hdev99@github.com/hunglt2604/back-office.git",
+    "branch": "master"
+  },
+  {
+    "path": "Nestjs/aniawork-crm-backend",
+    "origin": "git@gitlab.com:vue-templates1/aniawork-crm-backend.git",
+    "branch": "base-setup"
+  },
+  {
+    "path": "AutomationTesting/demo",
+    "origin": "git@github.com:hongquyenauto/demo.git",
+    "branch": "main"
+  },
+  {
+    "path": "AutomationTesting/tabtab-testing-auto",
+    "origin": "git@github.com:aniadev/tabtab-testing-auto.git",
+    "branch": "master"
+  }
+]

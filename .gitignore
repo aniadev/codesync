@@ -1,0 +1,20 @@
+# Ignore build output
+target/
+
+# Ignore editor directories
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Ignore temporary files
+*.swp
+*.swo
+
+# Ignore node_modules
+node_modules/
+
+# Ignore Cargo.lock for libraries (optional for binaries)
+# Uncomment the next line if you don't want to commit Cargo.lock
+# Cargo.lock
